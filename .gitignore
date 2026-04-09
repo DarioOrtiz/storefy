@@ -1,0 +1,33 @@
+# ===================
+# Python / Backend
+# ===================
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.sqlite3
+
+# ===================
+# Node / React / Vite
+# ===================
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+npm-debug.log
+package-lock.json
+yarn.lock
+
+# ===================
+# IDEs / Sistema
+# ===================
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===================
+# PostgreSQL / DB locales
+# ===================
+*.db
+*.dump
